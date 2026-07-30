@@ -1,0 +1,11 @@
+Algoritmo AreaTrinagulo
+	Escribir "baseTriangulo :"
+	Leer B
+	Escribir "alturaTriangulo :"
+	leer A
+	resultado<-B*A/2
+	Escribir " resultadoArea: " (resultado)
+	
+FinAlgoritmo
+//evaluacionP1: https://github.com/kevincardenas67p-cloud/evaluacionP1.git
+// evaluacionP2: https://github.com/kevincardenas67p-cloud/ejerciciosAlgoritmosNomenclatura.git
